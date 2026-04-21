@@ -1,0 +1,12 @@
+[project]
+name = "customer-support"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-google-genai>=4.2.2",
+    "langgraph>=1.1.8",
+    "langgraph-cli>=0.4.23",
+    "python-dotenv>=1.2.2",
+]
